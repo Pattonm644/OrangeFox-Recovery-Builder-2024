@@ -32,7 +32,7 @@ jobs:
           mkdir -p ~/fox_12.1
           cd ~/fox_12.1
           git config --global user.name "Pattonm644"
-          git config --global user.email "pattonm644@://github.com"
+          git config --global user.email "pattonm644@gmail.com"
           repo init --depth=1 -u https://gitlab.com -b fox_12.1
           repo sync -c -j$(nproc --all) --force-sync --no-clone-bundle --no-tags
 
